@@ -1,9 +1,15 @@
 import React from 'react';
 import { FiArrowRight } from 'react-icons/fi';
+import { useNavigate } from 'react-router-dom';
 
 const AiProject = () => {
+  const navigate = useNavigate();
+
   return (
-    <div className="brutalist-card h-full justify-between overflow-hidden relative">
+    <div 
+      className="brutalist-card h-full justify-between overflow-hidden relative cursor-pointer group hover:border-[var(--accent)] transition-all"
+      onClick={() => navigate('/attendance')}
+    >
       <div className="absolute top-0 right-0 w-32 h-32 bg-[var(--accent)] rounded-bl-full group-hover:scale-110 transition-transform"></div>
       
       <div className="relative z-10">
@@ -12,14 +18,11 @@ const AiProject = () => {
           Face Recognition Attendance
         </h2>
         
-        <a 
-          href="https://glug-logbook.vercel.app/" 
-          target="_blank" 
-          rel="noopener noreferrer" 
-          className="mt-6 inline-block w-max bg-[var(--accent)] text-black px-6 py-3 font-bold uppercase tracking-widest border-2 border-[var(--border)] hover:bg-black hover:text-white transition-all shadow-[4px_4px_0px_var(--border)] active:translate-y-[2px] active:shadow-none"
+        <span 
+          className="mt-6 inline-block w-max bg-[var(--accent)] text-black px-6 py-3 font-bold uppercase tracking-widest border-2 border-[var(--border)] group-hover:bg-black group-hover:text-white transition-all shadow-[4px_4px_0px_var(--border)]"
         >
-          VISIT LIVE SITE 🌎
-        </a>
+          VIEW CASE STUDY 🔗
+        </span>
         
         <div className="flex flex-col py-6 gap-6 font-inter font-bold">
           <div className="flex items-center gap-4">
